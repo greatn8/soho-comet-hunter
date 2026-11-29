@@ -1384,7 +1384,9 @@ async function refreshCCOR() {
     const payload = await response.json();
     ccorPayload = payload;
     const cameras = payload.instruments || {};
-    status.textContent = ["ccor1", "ccor2"].map(camera => {
+    const generated = Date.parse(payload.generated_at || "");
+    const stale = !Number.isFinite(generated) || Date.now() - generated > 2 * 60 * 60 * 1000;
+    status.textContent = (stale ? "STALE / CHECK CCOR WATCHER · " : "") + ["ccor1", "ccor2"].map(camera => {
       const info = cameras[camera] || {};
       const search = info.detector_search || {};
       return camera.toUpperCase() + ": " + (info.status || "NOT_STARTED") +
