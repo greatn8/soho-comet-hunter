@@ -621,6 +621,11 @@ def integrate_events(previous, detected, camera, now):
 REVIEW_MIN_DISPLACEMENT_PX_512 = 6.0
 REVIEW_MIN_DURATION_HOURS = 1.5
 REVIEW_MIN_OBSERVATIONS = 5
+# The published CCOR shortlist was dominated by coherent ~1-2 px/hour
+# tracks. Keep them in the local evidence, but prioritize clearly faster
+# movement for the public review. This is apparent JPEG-plane motion,
+# not a claim that every slower object is a star.
+REVIEW_MIN_SPEED_PX_H_512 = 3.0
 
 
 def review_motion_evidence(row):
@@ -651,19 +656,24 @@ def review_motion_evidence(row):
     except (ValueError, KeyError, TypeError, IndexError, OverflowError):
         return {
             "status": "UNASSESSABLE", "displacement_px_512": None,
-            "duration_hours": None, "minimum_displacement_px_512":
-                REVIEW_MIN_DISPLACEMENT_PX_512,
+            "duration_hours": None, "speed_px_h_512": None,
+            "minimum_displacement_px_512": REVIEW_MIN_DISPLACEMENT_PX_512,
+            "minimum_speed_px_h_512": REVIEW_MIN_SPEED_PX_H_512,
         }
 
+    speed = displacement / hours if hours > 0 else 0.0
     measurable = (displacement >= REVIEW_MIN_DISPLACEMENT_PX_512 and
+                  speed >= REVIEW_MIN_SPEED_PX_H_512 and
                   hours >= REVIEW_MIN_DURATION_HOURS and
                   count >= REVIEW_MIN_OBSERVATIONS)
     return {
         "status": "MEASURABLE_MOTION" if measurable else "LIMITED_MOTION_EVIDENCE",
         "displacement_px_512": round(displacement, 2),
         "duration_hours": round(hours, 2),
+        "speed_px_h_512": round(speed, 2),
         "observation_count": count,
         "minimum_displacement_px_512": REVIEW_MIN_DISPLACEMENT_PX_512,
+        "minimum_speed_px_h_512": REVIEW_MIN_SPEED_PX_H_512,
         "minimum_duration_hours": REVIEW_MIN_DURATION_HOURS,
         "minimum_observations": REVIEW_MIN_OBSERVATIONS,
     }
@@ -690,6 +700,7 @@ def early_motion_review(row):
         frames = established["observation_count"]
         rms = float(row["rms_px"])
         if (displacement >= EARLY_MIN_DISPLACEMENT_PX_512 and
+                hours > 0 and displacement / hours >= REVIEW_MIN_SPEED_PX_H_512 and
                 hours >= EARLY_MIN_HOURS and frames >= EARLY_MIN_FRAMES and
                 math.isfinite(rms) and 0 <= rms <= EARLY_MAX_RMS_PX):
             return "EARLY"
@@ -934,7 +945,7 @@ def run_once(project, now=None, fetch=get, offline=False, complete_search=False,
         "instruments":instrument_states,"tracks":tracks,
         "frame_manifests":frame_manifests,
         "review_shortlist_ids":review_shortlist(tracks),
-        "review_shortlist_policy":"Dynamic outer-field rim mask and camera masks; recent early and established trajectory review; cached-frame continuity >=70%, no gap >2, residual compact source evidence on >=75% observed frames; nonpassing tracks retained locally",
+        "review_shortlist_policy":"Dynamic outer-field rim mask and camera masks; apparent motion >=3 px/hour in 512-pixel image coordinates for early and established public review; cached-frame continuity >=70%, no gap >2, residual compact source evidence on >=75% observed frames; slower tracks retained locally",
         "temporal_overlaps_not_duplicates":overlaps[:40],
         "warning":"Candidate trajectories are UNVERIFIED. Cross-camera time overlap is not a deduplication. No discovery or realtime alert is asserted."
     }
