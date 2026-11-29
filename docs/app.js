@@ -1310,6 +1310,16 @@ function ccorTogglePlay() {
     button.textContent = "⏸ Pause";
   }
 }
+// Match the CCOR publisher's public review speed floor, including when an
+// older cached payload still contains the slow tracks it used to shortlist.
+function ccorReviewSpeed(track) {
+  const motion = track?.review_motion_evidence || {};
+  const distance = Number(motion.displacement_px_512);
+  const duration = Number(motion.duration_hours);
+  return Number.isFinite(distance) && Number.isFinite(duration) && duration > 0
+    ? distance / duration : null;
+}
+function ccorHasReviewSpeed(track) { return ccorReviewSpeed(track) >= 3; }
 function ccorRenderCards() {
   const box = document.getElementById("ccorCandidates");
   if (!box || !ccorPayload) return;
@@ -1318,7 +1328,7 @@ function ccorRenderCards() {
   // hypotheses as a fallback if an older payload is briefly cached.
   const allowed = new Set(Array.isArray(ccorPayload.review_shortlist_ids)
     ? ccorPayload.review_shortlist_ids : []);
-  const selected = tracks.filter(t => allowed.has(t.id) &&
+  const selected = tracks.filter(t => allowed.has(t.id) && ccorHasReviewSpeed(t) &&
     (ccorCamera === "all" || t.camera === ccorCamera))
     .sort((a,b) => ccorSort === "newest"
       ? String(b.last || "").localeCompare(String(a.last || "")) ||
@@ -1354,6 +1364,8 @@ function ccorRenderCards() {
     escapeHtml(t.review_stage || "UNVERIFIED") +
     '</strong></div><div><span>Movement (px / 512)</span><strong>' +
     escapeHtml(t.review_motion_evidence?.displacement_px_512 ?? "—") +
+    '</strong></div><div><span>Speed (px/h)</span><strong>' +
+    escapeHtml(ccorReviewSpeed(t)?.toFixed(2) ?? "—") +
     '</strong></div><div><span>Duration (h)</span><strong>' +
     escapeHtml(t.review_motion_evidence?.duration_hours ?? "—") +
     '</strong></div><div><span>RMS (px)</span><strong>' + escapeHtml(t.rms_px) +
@@ -1377,7 +1389,9 @@ async function refreshCCOR() {
       const search = info.detector_search || {};
       return camera.toUpperCase() + ": " + (info.status || "NOT_STARTED") +
         " · frames " + (info.cached_recent_frames || 0) +
-        " · reviews " + ((payload.published_per_camera || {})[camera] ?? (payload.tracks || []).filter(t => t.camera === camera).length) +
+        " · reviews " + (payload.tracks || []).filter(t =>
+          t.camera === camera && payload.review_shortlist_ids?.includes(t.id) &&
+          ccorHasReviewSpeed(t)).length +
         (search.distinct_hypotheses != null ? " · hypotheses " + search.distinct_hypotheses : "");
     }).join(" | ") + " · Last check: " + formatDate(payload.generated_at);
     ccorRenderCards();
