@@ -30,5 +30,10 @@ while true; do
   if ! bash ./tools/ensure_realtime_running.sh >> "$LOG" 2>&1; then
     echo "[$(date -u +'%Y-%m-%dT%H:%M:%SZ')] WARNING: realtime hunter recovery failed" | tee -a "$LOG"
   fi
+  # The CCOR producer is independent. Its last saved result is an opt-in
+  # marker; recover its own watcher if that result stopped advancing.
+  if ! bash ./tools/ensure_ccor_running.sh >> "$LOG" 2>&1; then
+    echo "[$(date -u +'%Y-%m-%dT%H:%M:%SZ')] WARNING: CCOR watcher recovery failed" | tee -a "$LOG"
+  fi
   sleep "$INTERVAL"
 done
