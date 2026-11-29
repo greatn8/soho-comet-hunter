@@ -96,6 +96,26 @@ class CCORTests(unittest.TestCase):
         self.assertEqual(ch.review_shortlist([tiny,moving],limit_per_camera=5),["moving"])
         self.assertEqual(len([tiny,moving]),2)
 
+    def test_slow_long_track_does_not_fill_public_review(self):
+        row={"camera":"ccor2","id":"slow","first":"2026-10-24T09:00:00Z",
+             "last":"2026-10-24T13:00:00Z","frames":12,"rms_px":0.3,
+             "processing_shape":[512,512],"review_validation":{"status":"PASS"},
+             "x_first":100,"y_first":100,"x_last":108,"y_last":100}
+        evidence=ch.review_motion_evidence(row)
+        self.assertEqual(evidence["speed_px_h_512"],2.0)
+        self.assertEqual(evidence["status"],"LIMITED_MOTION_EVIDENCE")
+        self.assertEqual(ch.early_motion_review(row),"INSUFFICIENT")
+        self.assertEqual(ch.review_shortlist([row]),[])
+
+    def test_fast_early_entry_is_still_shortlisted(self):
+        row={"camera":"ccor2","id":"entering","first":"2026-10-24T09:00:00Z",
+             "last":"2026-10-24T10:00:00Z","frames":4,"rms_px":0.3,
+             "processing_shape":[512,512],"review_validation":{"status":"PASS"},
+             "field_rim_review":{"status":"CLEAR"},
+             "x_first":430,"y_first":250,"x_last":425,"y_last":250}
+        self.assertEqual(ch.early_motion_review(row),"EARLY")
+        self.assertEqual(ch.review_shortlist([row]),["entering"])
+
     def test_short_duration_and_low_frame_count_not_shortlisted(self):
         base={"camera":"ccor2","first":"2026-10-24T10:00:00Z",
               "last":"2026-10-24T10:45:00Z","frames":4,
