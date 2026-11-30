@@ -42,7 +42,7 @@ overlap between the two cameras is recorded as a review hint, never as proof
 of a shared comet. Different instruments must be matched through calibrated
 sky coordinates before any cross-camera duplicate suppression.
 
-**Do not autostart or treat this as science-grade detection yet.**
+**Do not start this on a new host or treat it as science-grade detection yet.**
 Instrument pointing and plate scale, central occulting masks, background
 systematics, star rejection and known-comet recall require calibration with
 independently confirmed CCOR1 and CCOR2 tracks. The first release scans
@@ -50,6 +50,14 @@ bright positive temporal residual peaks in JPEG quicklooks and finds
 consistent motions; it may miss faint comets and produce many artifacts.
 Real-time ingestion availability, source content, precision and performance
 must be checked on the Bourbaki host.
+
+After an operator has opted in and produced a valid local CCOR result on
+Bourbaki, the dashboard publisher checks that separate watcher each cycle.
+It can restart the dedicated `comet_ccor` tmux session if the process is
+missing or its saved result is older than two hours. A site containing only
+the static published JSON does not start a CCOR watcher. Set
+`COMET_CCOR_AUTO_RECOVER=0` to disable recovery. A watcher running outside
+the dedicated session is never terminated automatically.
 
 Do not use this script as evidence of a new or confirmed comet without
 manual verification against original NOAA frames and the latest official
