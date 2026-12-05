@@ -1,9 +1,9 @@
 {
   "available": true,
-  "source_updated_at": "2026-12-05T16:08:30.608292Z",
+  "source_updated_at": "2026-12-05T16:26:30.660691Z",
   "last_frame": "20261205_1406_c3_1024.jpg",
   "latest_frame_image": null,
-  "hunter_heartbeat_at": "2026-12-05T16:08:30.608480Z",
+  "hunter_heartbeat_at": "2026-12-05T16:26:30.659517Z",
   "hunter_status": "running",
   "hunter_phase": "Running multiscale CUDA detector",
   "hunter_progress": null,
@@ -7930,7 +7930,12 @@
       "available_source_frames": 31,
       "endpoint_order_corrected": false,
       "edge_relevant": true,
-      "hours_behind_latest": 0.6
+      "hours_behind_latest": 0.6,
+      "review_video": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261205T0554_428BC28A/zoom_annotated.mp4",
+      "review_raw_video": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261205T0554_428BC28A/zoom_raw.mp4",
+      "review_full_video": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261205T0554_428BC28A/full_annotated.mp4",
+      "review_thumbnail": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261205T0554_428BC28A/zoom_contact_sheet.jpg",
+      "media_status": "AVAILABLE"
     },
     {
       "candidate": "C9000000536382",
@@ -8548,7 +8553,7 @@
       "hours_behind_latest": 5.6
     },
     {
-      "candidate": "C9000000536304",
+      "candidate": "C9000000536259",
       "resolution": 1024,
       "source_window_hours": 48,
       "status": "SEEN_ALREADY",
@@ -8557,43 +8562,47 @@
       "review_class": "SECONDARY",
       "historical_recovery_profile": true,
       "pixel_verification": {
-        "status": "EMPTY",
-        "samples": 43,
-        "hits": 4,
-        "hit_fraction": 0.093,
-        "median_snr": 1.59,
-        "peak_snr": 7.192,
-        "median_contrast": 42.8,
-        "median_compactness": 37.6,
-        "longest_hit_run": 2,
-        "evidence_score": 26.27,
+        "status": "STRONG",
+        "samples": 39,
+        "hits": 39,
+        "hit_fraction": 1.0,
+        "median_snr": 14.923,
+        "peak_snr": 17.248,
+        "median_contrast": 177.0,
+        "median_compactness": 172.0,
+        "longest_hit_run": 39,
+        "evidence_score": 107.0,
         "temporal_motion": {
           "status": "MEASURED",
-          "tested": 7,
-          "supported": 1,
-          "support_fraction": 0.1429,
-          "median_excess": 4.6
+          "tested": 4,
+          "supported": 0,
+          "support_fraction": 0.0,
+          "median_excess": 1.0
         }
       },
       "star_field": {
-        "status": "INSUFFICIENT_EVIDENCE",
-        "neighbors": 0,
-        "independent_neighbors": 0,
+        "status": "NO_CONSENSUS",
+        "neighbors": 1,
+        "independent_neighbors": 1,
         "spread_512": 0.0,
         "velocity_tolerance_512": 0.45
       },
       "image_star_motion": {
         "status": "NO_CONSENSUS",
-        "matches": 28,
+        "matches": 37,
         "max_control_matches": 46,
-        "field_tiles": 22,
-        "spread_512": 552.3,
+        "field_tiles": 25,
+        "spread_512": 570.3,
         "tested_hours": 4.2,
         "method": "two_frame_compact_sources"
       },
       "edge_review": {
-        "status": "CLEAR",
-        "effective_mask_px": 48
+        "status": "BORDER_CONFINED",
+        "edge": "BOTTOM",
+        "max_edge_distance_512": 17.5,
+        "original_mask_512": 24.0,
+        "effective_mask_px": 48,
+        "reason": "Entire candidate endpoint path remains inside the original 512-scale border mask"
       },
       "bright_streak_review": {
         "status": "CLEAR",
@@ -8605,126 +8614,61 @@
         "line_samples": []
       },
       "coronal_structure_review": {
-        "status": "BROAD_BUT_MOVING",
-        "frames_checked": 12,
-        "broad_frames": 12,
-        "broad_fraction": 1.0,
-        "motion_checks": 7,
-        "motion_supported": 1,
-        "min_broad_fraction": 0.6,
-        "samples": [
-          {
-            "frame": "20261204_0530_c3_1024.jpg",
-            "broad": true,
-            "core": 81.0,
-            "central_pixel": 116,
-            "inward": 72.0,
-            "outward": 72.0,
-            "broad_ratio": 0.889,
-            "radial_asymmetry": 0.0
-          },
-          {
-            "frame": "20261204_0642_c3_1024.jpg",
-            "broad": true,
-            "core": 71.0,
-            "central_pixel": 102,
-            "inward": 71.0,
-            "outward": 68.0,
-            "broad_ratio": 0.958,
-            "radial_asymmetry": 0.042
-          },
-          {
-            "frame": "20261204_0730_c3_1024.jpg",
-            "broad": true,
-            "core": 70.0,
-            "central_pixel": 15,
-            "inward": 71.0,
-            "outward": 70.0,
-            "broad_ratio": 1.0,
-            "radial_asymmetry": 0.014
-          },
-          {
-            "frame": "20261204_0830_c3_1024.jpg",
-            "broad": true,
-            "core": 52.0,
-            "central_pixel": 72,
-            "inward": 71.0,
-            "outward": 70.0,
-            "broad_ratio": 1.346,
-            "radial_asymmetry": 0.019
-          },
-          {
-            "frame": "20261204_0942_c3_1024.jpg",
-            "broad": true,
-            "core": 67.0,
-            "central_pixel": 96,
-            "inward": 69.0,
-            "outward": 65.0,
-            "broad_ratio": 0.97,
-            "radial_asymmetry": 0.06
-          },
-          {
-            "frame": "20261204_1118_c3_1024.jpg",
-            "broad": true,
-            "core": 70.0,
-            "central_pixel": 74,
-            "inward": 68.0,
-            "outward": 69.0,
-            "broad_ratio": 0.971,
-            "radial_asymmetry": 0.014
-          }
-        ]
+        "status": "UNAVAILABLE",
+        "frames_checked": 0,
+        "broad_frames": 0,
+        "reason": "Insufficient usable image frames"
       },
-      "first": "20261204_0530_c3_1024.jpg",
-      "last": "20261204_1618_c3_1024.jpg",
-      "frames": 32,
-      "rms": 1.09,
-      "speed": 3.55,
-      "vx": -2.47,
-      "vy": 2.55,
-      "sunward": 3.6,
-      "score": 395.73,
-      "motion_family_size": 22,
-      "event_group": "LEG068_C9000000536304",
+      "first": "20261204_0742_c3_1024.jpg",
+      "last": "20261204_1718_c3_1024.jpg",
+      "frames": 35,
+      "rms": 1.47,
+      "speed": 2.77,
+      "vx": 2.55,
+      "vy": -1.08,
+      "sunward": 2.11,
+      "score": 422.71,
+      "motion_family_size": 6,
+      "event_group": "LEG072_C9000000536259",
       "members": 1,
       "member_ids": [
-        "C9000000536304"
+        "C9000000536259"
       ],
-      "review_id": "RT20261204T0530_960B6A29",
+      "review_id": "RT20261204T0742_077D57FB",
       "review_error": "",
       "trajectory_warning": "",
       "quality_issues": [],
-      "available_source_frames": 43,
+      "available_source_frames": 39,
       "endpoint_order_corrected": false,
       "edge_relevant": true,
-      "hours_behind_latest": 21.8
+      "hours_behind_latest": 20.8
     },
     {
-      "candidate": "C9000000536332",
+      "candidate": "C9000000535877",
       "resolution": 1024,
-      "source_window_hours": 48,
+      "source_window_hours": 12,
       "status": "SEEN_ALREADY",
       "report_id": "",
       "match_error_1024": "",
-      "review_class": "SECONDARY",
-      "historical_recovery_profile": true,
+      "review_class": "LOW_SUPPORT",
+      "historical_recovery_profile": false,
       "pixel_verification": {
         "status": "EMPTY",
-        "samples": 45,
-        "hits": 3,
-        "hit_fraction": 0.0667,
-        "median_snr": 1.603,
-        "peak_snr": 3.155,
-        "median_contrast": 42.0,
-        "median_compactness": 34.6,
-        "longest_hit_run": 1,
-        "evidence_score": 16.81,
+        "samples": 38,
+        "hits": 0,
+        "hit_fraction": 0.0,
+        "median_snr": 0.952,
+        "peak_snr": 1.267,
+        "median_contrast": 26.35,
+        "median_compactness": 25.9,
+        "longest_hit_run": 0,
+        "evidence_score": 5.71,
         "temporal_motion": {
           "status": "MEASURED",
-          "tested": 7,
+          "tested": 16,
           "supported": 0,
           "support_fraction": 0.0,
-          "median_excess": -15.7
+          "median_excess": -1.95
         }
       },
       "star_field": {
@@ -8735,13 +8679,7 @@
         "velocity_tolerance_512": 0.45
       },
       "image_star_motion": {
-        "status": "NO_CONSENSUS",
-        "matches": 28,
-        "max_control_matches": 46,
-        "field_tiles": 22,
-        "spread_512": 552.3,
-        "tested_hours": 4.2,
-        "method": "two_frame_compact_sources"
+        "status": "OUTSIDE_REFERENCE_RANGE"
       },
       "edge_review": {
         "status": "CLEAR",
@@ -8759,97 +8697,102 @@
       "coronal_structure_review": {
         "status": "LIKELY_CORONAL_STRUCTURE",
         "frames_checked": 12,
-        "broad_frames": 12,
-        "broad_fraction": 1.0,
-        "motion_checks": 7,
+        "broad_frames": 9,
+        "broad_fraction": 0.75,
+        "motion_checks": 16,
         "motion_supported": 0,
         "min_broad_fraction": 0.6,
         "samples": [
           {
-            "frame": "20261204_0506_c3_1024.jpg",
-            "broad": true,
-            "core": 68.0,
-            "central_pixel": 137,
-            "inward": 70.0,
-            "outward": 67.0,
-            "broad_ratio": 0.985,
-            "radial_asymmetry": 0.044
+            "frame": "20261205_0454_c3_1024.jpg",
+            "broad": false,
+            "core": 19.0,
+            "central_pixel": 73,
+            "inward": 36.0,
+            "outward": 30.0,
+            "broad_ratio": 1.579,
+            "radial_asymmetry": 0.316
           },
           {
-            "frame": "20261204_0554_c3_1024.jpg",
+            "frame": "20261205_0530_c3_1024.jpg",
             "broad": true,
-            "core": 71.0,
-            "central_pixel": 81,
-            "inward": 69.0,
-            "outward": 71.0,
-            "broad_ratio": 0.972,
-            "radial_asymmetry": 0.028
+            "core": 48.0,
+            "central_pixel": 64,
+            "inward": 49.0,
+            "outward": 37.0,
+            "broad_ratio": 0.771,
+            "radial_asymmetry": 0.25
           },
           {
-            "frame": "20261204_0706_c3_1024.jpg",
-            "broad": true,
-            "core": 56.0,
-            "central_pixel": 50,
-            "inward": 70.0,
-            "outward": 69.0,
-            "broad_ratio": 1.232,
-            "radial_asymmetry": 0.018
+            "frame": "20261205_0642_c3_1024.jpg",
+            "broad": false,
+            "core": 40.0,
+            "central_pixel": 96,
+            "inward": 41.0,
+            "outward": 50.0,
+            "broad_ratio": 1.025,
+            "radial_asymmetry": 0.225
           },
           {
-            "frame": "20261204_0806_c3_1024.jpg",
+            "frame": "20261205_0718_c3_1024.jpg",
             "broad": true,
-            "core": 67.0,
-            "central_pixel": 59,
-            "inward": 70.0,
-            "outward": 70.0,
+            "core": 52.0,
+            "central_pixel": 72,
+            "inward": 49.0,
+            "outward": 47.0,
+            "broad_ratio": 0.904,
+            "radial_asymmetry": 0.038
+          },
+          {
+            "frame": "20261205_0754_c3_1024.jpg",
+            "broad": true,
+            "core": 44.0,
+            "central_pixel": 80,
+            "inward": 54.0,
+            "outward": 46.0,
             "broad_ratio": 1.045,
-            "radial_asymmetry": 0.0
+            "radial_asymmetry": 0.182
           },
           {
-            "frame": "20261204_0930_c3_1024.jpg",
-            "broad": true,
-            "core": 73.0,
-            "central_pixel": 97,
-            "inward": 69.0,
-            "outward": 71.0,
-            "broad_ratio": 0.945,
-            "radial_asymmetry": 0.027
-          },
-          {
-            "frame": "20261204_1106_c3_1024.jpg",
-            "broad": true,
-            "core": 64.0,
-            "central_pixel": 87,
-            "inward": 70.0,
-            "outward": 68.0,
-            "broad_ratio": 1.062,
-            "radial_asymmetry": 0.031
+            "frame": "20261205_0842_c3_1024.jpg",
+            "broad": false,
+            "core": 55.0,
+            "central_pixel": 37,
+            "inward": 61.0,
+            "outward": 37.0,
+            "broad_ratio": 0.673,
+            "radial_asymmetry": 0.436
           }
         ]
       },
-      "first": "20261204_0506_c3_1024.jpg",
-      "last": "20261204_1618_c3_1024.jpg",
-      "frames": 31,
-      "rms": 1.27,
-      "speed": 3.5,
-      "vx": -2.44,
-      "vy": 2.51,
-      "sunward": 3.54,
-      "score": 381.39,
-      "motion_family_size": 22,
-      "event_group": "LEG069_C9000000536332",
-      "members": 1,
+      "first": "20261205_0454_c3_1024.jpg",
+      "last": "20261205_1354_c3_1024.jpg",
+      "frames": 23,
+      "rms": 1.21,
+      "speed": 21.15,
+      "vx": -14.99,
+      "vy": 14.92,
+      "sunward": 21.29,
+      "score": 300.42,
+      "motion_family_size": 3,
+      "event_group": "LEG001_C9000000535877",
+      "members": 6,
       "member_ids": [
-        "C9000000536332"
+        "C9000000535877",
+        "C9000000535844",
+        "C9000000535966",
+        "C9000000535835",
+        "C9000000535884",
+        "C9000000535955"
       ],
-      "review_id": "RT20261204T0506_F9CBD190",
+      "review_id": "RT20261205T0454_A15572E5",
       "review_error": "",
       "trajectory_warning": "",
       "quality_issues": [],
-      "available_source_frames": 45,
+      "available_source_frames": 38,
       "endpoint_order_corrected": false,
       "edge_relevant": true,
-      "hours_behind_latest": 21.8
+      "hours_behind_latest": 0.2
     }
   ],
   "review_candidates": [
@@ -18180,164 +18123,6 @@
       "review_thumbnail": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261204T1206_3F42EE3D/zoom_contact_sheet.jpg"
     },
     {
-      "candidate": "C9000000521445",
-      "resolution": 1024,
-      "source_window_hours": 12,
-      "status": "SEEN_ALREADY",
-      "report_id": "",
-      "match_error_1024": "",
-      "review_class": "STRONG_REVIEW",
-      "historical_recovery_profile": true,
-      "pixel_verification": {
-        "status": "STRONG",
-        "samples": 16,
-        "hits": 16,
-        "hit_fraction": 1.0,
-        "median_snr": 8.89,
-        "peak_snr": 23.769,
-        "median_contrast": 76.15,
-        "median_compactness": 56.3,
-        "longest_hit_run": 16,
-        "evidence_score": 107.0,
-        "temporal_motion": {
-          "status": "UNAVAILABLE",
-          "tested": 0,
-          "supported": 0,
-          "support_fraction": 0.0,
-          "median_excess": 0.0
-        }
-      },
-      "star_field": {
-        "status": "NO_CONSENSUS",
-        "neighbors": 0,
-        "independent_neighbors": 0,
-        "spread_512": 0.0,
-        "velocity_tolerance_512": 0.45
-      },
-      "image_star_motion": {
-        "status": "NO_CONSENSUS",
-        "matches": 16,
-        "max_control_matches": 41,
-        "field_tiles": 11,
-        "spread_512": 533.2,
-        "tested_hours": 4.0,
-        "method": "two_frame_compact_sources"
-      },
-      "edge_review": {
-        "status": "CLEAR",
-        "effective_mask_px": 48
-      },
-      "bright_streak_review": {
-        "status": "CLEAR",
-        "frames_checked": 16,
-        "frames_near_streak": 0,
-        "near_fraction": 0.0,
-        "margin_px_512": 18,
-        "min_run_fraction": 0.18,
-        "line_samples": []
-      },
-      "coronal_structure_review": {
-        "status": "MOTION_UNASSESSABLE",
-        "frames_checked": 12,
-        "broad_frames": 12,
-        "broad_fraction": 1.0,
-        "motion_checks": 0,
-        "motion_supported": 0,
-        "min_broad_fraction": 0.6,
-        "samples": [
-          {
-            "frame": "20261204_1254_c3_1024.jpg",
-            "broad": true,
-            "core": 100.0,
-            "central_pixel": 255,
-            "inward": 78.0,
-            "outward": 77.0,
-            "broad_ratio": 0.77,
-            "radial_asymmetry": 0.01
-          },
-          {
-            "frame": "20261204_1330_c3_1024.jpg",
-            "broad": true,
-            "core": 89.0,
-            "central_pixel": 255,
-            "inward": 78.0,
-            "outward": 77.0,
-            "broad_ratio": 0.865,
-            "radial_asymmetry": 0.011
-          },
-          {
-            "frame": "20261204_1354_c3_1024.jpg",
-            "broad": true,
-            "core": 85.0,
-            "central_pixel": 86,
-            "inward": 80.0,
-            "outward": 76.0,
-            "broad_ratio": 0.894,
-            "radial_asymmetry": 0.047
-          },
-          {
-            "frame": "20261204_1406_c3_1024.jpg",
-            "broad": true,
-            "core": 79.0,
-            "central_pixel": 74,
-            "inward": 79.0,
-            "outward": 78.0,
-            "broad_ratio": 0.987,
-            "radial_asymmetry": 0.013
-          },
-          {
-            "frame": "20261204_1418_c3_1024.jpg",
-            "broad": true,
-            "core": 85.0,
-            "central_pixel": 94,
-            "inward": 77.0,
-            "outward": 78.0,
-            "broad_ratio": 0.906,
-            "radial_asymmetry": 0.012
-          },
-          {
-            "frame": "20261204_1442_c3_1024.jpg",
-            "broad": true,
-            "core": 87.0,
-            "central_pixel": 76,
-            "inward": 77.0,
-            "outward": 74.0,
-            "broad_ratio": 0.851,
-            "radial_asymmetry": 0.034
-          }
-        ]
-      },
-      "first": "20261204_1254_c3_1024.jpg",
-      "last": "20261204_1618_c3_1024.jpg",
-      "frames": 14,
-      "rms": 1.37,
-      "speed": 5.43,
-      "vx": 5.24,
-      "vy": 1.42,
-      "sunward": 4.4,
-      "score": 178.81,
-      "motion_family_size": 3,
-      "event_group": "LEG030_C9000000521445",
-      "members": 2,
-      "member_ids": [
-        "C9000000521445",
-        "C9000000522292"
-      ],
-      "review_id": "RT20261204T1254_DB3338C9",
-      "review_error": "",
-      "trajectory_warning": "",
-      "quality_issues": [],
-      "available_source_frames": 16,
-      "endpoint_order_corrected": false,
-      "edge_relevant": true,
-      "hours_behind_latest": 3.6,
-      "media_status": "AVAILABLE",
-      "review_video": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261204T1254_DB3338C9/zoom_annotated.mp4",
-      "review_raw_video": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261204T1254_DB3338C9/zoom_raw.mp4",
-      "review_full_video": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261204T1254_DB3338C9/full_annotated.mp4",
-      "review_thumbnail": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261204T1254_DB3338C9/zoom_contact_sheet.jpg"
-    },
-    {
       "candidate": "C9000000535840",
       "resolution": 1024,
       "source_window_hours": 12,
@@ -23858,6 +23643,168 @@
       "edge_relevant": true,
       "hours_behind_latest": 11.4,
       "media_status": "MISSING"
+    },
+    {
+      "candidate": "C9000000536377",
+      "resolution": 1024,
+      "source_window_hours": 48,
+      "status": "UNMATCHED",
+      "report_id": "",
+      "match_error_1024": "",
+      "review_class": "SECONDARY",
+      "historical_recovery_profile": true,
+      "pixel_verification": {
+        "status": "STRONG",
+        "samples": 31,
+        "hits": 31,
+        "hit_fraction": 1.0,
+        "median_snr": 13.115,
+        "peak_snr": 15.72,
+        "median_contrast": 175.0,
+        "median_compactness": 35.2,
+        "longest_hit_run": 31,
+        "evidence_score": 107.0,
+        "temporal_motion": {
+          "status": "UNAVAILABLE",
+          "tested": 0,
+          "supported": 0,
+          "support_fraction": 0.0,
+          "median_excess": 0.0
+        }
+      },
+      "star_field": {
+        "status": "NO_CONSENSUS",
+        "neighbors": 1,
+        "independent_neighbors": 1,
+        "spread_512": 0.0,
+        "velocity_tolerance_512": 0.45
+      },
+      "image_star_motion": {
+        "status": "NO_CONSENSUS",
+        "matches": 32,
+        "max_control_matches": 46,
+        "field_tiles": 24,
+        "spread_512": 570.3,
+        "tested_hours": 4.2,
+        "method": "two_frame_compact_sources"
+      },
+      "edge_review": {
+        "status": "BORDER_CONFINED",
+        "edge": "BOTTOM",
+        "max_edge_distance_512": 21.5,
+        "original_mask_512": 24.0,
+        "effective_mask_px": 48,
+        "reason": "Entire candidate endpoint path remains inside the original 512-scale border mask"
+      },
+      "bright_streak_review": {
+        "status": "CLEAR",
+        "frames_checked": 16,
+        "frames_near_streak": 0,
+        "near_fraction": 0.0,
+        "margin_px_512": 18,
+        "min_run_fraction": 0.18,
+        "line_samples": []
+      },
+      "coronal_structure_review": {
+        "status": "CLEAR",
+        "frames_checked": 9,
+        "broad_frames": 1,
+        "broad_fraction": 0.111,
+        "motion_checks": 0,
+        "motion_supported": 0,
+        "min_broad_fraction": 0.6,
+        "samples": [
+          {
+            "frame": "20261205_0754_c3_1024.jpg",
+            "broad": false,
+            "core": 253.0,
+            "central_pixel": 255,
+            "inward": 80.0,
+            "outward": 50.0,
+            "broad_ratio": 0.198,
+            "radial_asymmetry": 0.119
+          },
+          {
+            "frame": "20261205_0830_c3_1024.jpg",
+            "broad": false,
+            "core": 89.0,
+            "central_pixel": 67,
+            "inward": 80.0,
+            "outward": 50.0,
+            "broad_ratio": 0.562,
+            "radial_asymmetry": 0.337
+          },
+          {
+            "frame": "20261205_0906_c3_1024.jpg",
+            "broad": false,
+            "core": 82.0,
+            "central_pixel": 78,
+            "inward": 82.0,
+            "outward": 50.0,
+            "broad_ratio": 0.61,
+            "radial_asymmetry": 0.39
+          },
+          {
+            "frame": "20261205_0930_c3_1024.jpg",
+            "broad": false,
+            "core": 78.0,
+            "central_pixel": 71,
+            "inward": 82.0,
+            "outward": 50.0,
+            "broad_ratio": 0.641,
+            "radial_asymmetry": 0.41
+          },
+          {
+            "frame": "20261205_1030_c3_1024.jpg",
+            "broad": false,
+            "core": 85.0,
+            "central_pixel": 84,
+            "inward": 80.0,
+            "outward": 50.0,
+            "broad_ratio": 0.588,
+            "radial_asymmetry": 0.353
+          },
+          {
+            "frame": "20261205_1130_c3_1024.jpg",
+            "broad": false,
+            "core": 104.0,
+            "central_pixel": 104,
+            "inward": 80.0,
+            "outward": 50.0,
+            "broad_ratio": 0.481,
+            "radial_asymmetry": 0.288
+          }
+        ]
+      },
+      "first": "20261205_0554_c3_1024.jpg",
+      "last": "20261205_1330_c3_1024.jpg",
+      "frames": 30,
+      "rms": 1.35,
+      "speed": 2.5,
+      "vx": 1.71,
+      "vy": -1.82,
+      "sunward": 2.3,
+      "score": 364.71,
+      "motion_family_size": 3,
+      "event_group": "LEG061_C9000000536377",
+      "members": 2,
+      "member_ids": [
+        "C9000000536377",
+        "C9000000536414"
+      ],
+      "review_id": "RT20261205T0554_428BC28A",
+      "review_error": "",
+      "trajectory_warning": "",
+      "quality_issues": [],
+      "available_source_frames": 31,
+      "endpoint_order_corrected": false,
+      "edge_relevant": true,
+      "hours_behind_latest": 0.6,
+      "review_video": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261205T0554_428BC28A/zoom_annotated.mp4",
+      "review_raw_video": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261205T0554_428BC28A/zoom_raw.mp4",
+      "review_full_video": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261205T0554_428BC28A/full_annotated.mp4",
+      "review_thumbnail": "https://raw.githubusercontent.com/greatn8/soho-comet-hunter/live-media/RT20261205T0554_428BC28A/zoom_contact_sheet.jpg",
+      "media_status": "AVAILABLE"
     }
   ],
   "review_retention_limit": 100,
