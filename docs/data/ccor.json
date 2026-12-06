@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T08:19:15Z",
+  "generated_at": "2026-12-06T08:50:18Z",
   "mode": "EXPERIMENTAL_REVIEW_ONLY",
   "automatic_email_alerts": false,
   "independently_confirmed": false,
@@ -10,7 +10,7 @@
       "new_images": 1,
       "indexed_images": 31,
       "cached_recent_frames": 19,
-      "last_frame": "2026-12-06T08:00:00Z",
+      "last_frame": "2026-12-06T08:30:00Z",
       "detected_this_cycle": 40,
       "retained_review_tracks": 100,
       "duplicate_identity_rows_in_prior_output": 0,
@@ -20,23 +20,23 @@
       "timestamp_overlay_mask": true,
       "timestamp_excluded_from_prior": 0,
       "timestamp_excluded_new_tracks": 0,
-      "irregular_motion_review_tracks": 13,
+      "irregular_motion_review_tracks": 14,
       "field_rim_excluded_tracks": 0,
-      "evidence_pass_tracks": 13,
-      "evidence_fail_tracks": 31,
-      "limited_motion_review_tracks": 68,
+      "evidence_pass_tracks": 21,
+      "evidence_fail_tracks": 57,
+      "limited_motion_review_tracks": 74,
       "detector_hit_40_hypothesis_cap": true,
       "detector_search": {
         "complete_search": false,
         "scan_completed": false,
         "stop_reason": "LEGACY_FIRST_40",
-        "seed_pairs_examined": 2299,
+        "seed_pairs_examined": 28596,
         "distinct_hypotheses": 40,
         "multi_baseline_seeds": false,
         "seed_frame_lags": [
           1
         ],
-        "seed_time_pairs": 1,
+        "seed_time_pairs": 6,
         "selected_hypotheses": 40,
         "per_frame_peak_cap": 70,
         "distinct_hypothesis_budget": 40,
@@ -50,7 +50,7 @@
       "new_images": 1,
       "indexed_images": 31,
       "cached_recent_frames": 19,
-      "last_frame": "2026-12-06T08:00:00Z",
+      "last_frame": "2026-12-06T08:30:00Z",
       "detected_this_cycle": 40,
       "retained_review_tracks": 100,
       "duplicate_identity_rows_in_prior_output": 0,
@@ -60,23 +60,23 @@
       "timestamp_overlay_mask": true,
       "timestamp_excluded_from_prior": 0,
       "timestamp_excluded_new_tracks": 0,
-      "irregular_motion_review_tracks": 11,
+      "irregular_motion_review_tracks": 12,
       "field_rim_excluded_tracks": 0,
-      "evidence_pass_tracks": 41,
+      "evidence_pass_tracks": 38,
       "evidence_fail_tracks": 25,
-      "limited_motion_review_tracks": 78,
+      "limited_motion_review_tracks": 77,
       "detector_hit_40_hypothesis_cap": true,
       "detector_search": {
         "complete_search": false,
         "scan_completed": false,
         "stop_reason": "LEGACY_FIRST_40",
-        "seed_pairs_examined": 26265,
+        "seed_pairs_examined": 19663,
         "distinct_hypotheses": 40,
         "multi_baseline_seeds": false,
         "seed_frame_lags": [
           1
         ],
-        "seed_time_pairs": 7,
+        "seed_time_pairs": 5,
         "selected_hypotheses": 40,
         "per_frame_peak_cap": 70,
         "distinct_hypothesis_budget": 40,
@@ -87,6 +87,154 @@
     }
   },
   "tracks": [
+    {
+      "id": "CCOR1-15d333d6060f",
+      "camera": "ccor1",
+      "review_class": "UNVERIFIED_MOTION",
+      "first": "2026-12-06T05:45:00Z",
+      "last": "2026-12-06T06:30:00Z",
+      "frames": 4,
+      "x_first": 138.0,
+      "y_first": 329.0,
+      "x_last": 139.0,
+      "y_last": 333.0,
+      "vx_px_h": 1.6,
+      "vy_px_h": 4.8,
+      "speed_px_h": 5.06,
+      "sunward_px_h": -1.75,
+      "rms_px": 0.71,
+      "processing_shape": [
+        512,
+        512
+      ],
+      "source_jpeg_shape": [
+        1204,
+        1205
+      ],
+      "source": "NOAA SWPC calibrated, background-subtracted L3 JPEG",
+      "points": [
+        {
+          "time": "2026-12-06T05:45:00Z",
+          "x": 138.0,
+          "y": 329.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0545_ccor1_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T06:00:00Z",
+          "x": 138.0,
+          "y": 330.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0600_ccor1_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T06:15:00Z",
+          "x": 139.0,
+          "y": 330.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0615_ccor1_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T06:30:00Z",
+          "x": 139.0,
+          "y": 333.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0630_ccor1_1024by960.jpg"
+        }
+      ],
+      "motion_consistency": {
+        "status": "PROVISIONALLY_CONSISTENT",
+        "reason": "No large local kinks detected",
+        "triples_checked": 2,
+        "max_kink_px": 1.58,
+        "max_velocity_change_px_h": 12.65,
+        "large_kinks": 0,
+        "direction_reversals": 0,
+        "thresholds": {
+          "kink_px": 3.0,
+          "velocity_change_px_h": 12.0
+        }
+      },
+      "review_motion_evidence": {
+        "status": "LIMITED_MOTION_EVIDENCE",
+        "displacement_px_512": 4.12,
+        "duration_hours": 0.75,
+        "speed_px_h_512": 5.5,
+        "observation_count": 4,
+        "minimum_displacement_px_512": 6.0,
+        "minimum_speed_px_h_512": 3.0,
+        "minimum_duration_hours": 1.5,
+        "minimum_observations": 5
+      },
+      "review_stage": "EARLY",
+      "field_rim_review": {
+        "status": "CLEAR",
+        "checked": 4,
+        "rim_hits": 0,
+        "margin_px_512": 8
+      },
+      "review_validation": {
+        "status": "PASS",
+        "continuity": {
+          "status": "PASS",
+          "matched": 4,
+          "available": 4,
+          "coverage": 1.0,
+          "longest_missing_run": 0,
+          "minimum_coverage": 0.7,
+          "maximum_missing_run": 2
+        },
+        "pixels": {
+          "status": "PASS",
+          "evaluated": 4,
+          "passed": 4,
+          "pass_fraction": 1.0,
+          "minimum_fraction": 0.75,
+          "samples": [
+            {
+              "time": "2026-12-06T05:45:00Z",
+              "pass": true,
+              "snr": 16.53,
+              "peak_residual": 49.0,
+              "compact_pixels": 6,
+              "peak_xy": [
+                138,
+                329
+              ]
+            },
+            {
+              "time": "2026-12-06T06:00:00Z",
+              "pass": true,
+              "snr": 18.21,
+              "peak_residual": 55.0,
+              "compact_pixels": 6,
+              "peak_xy": [
+                138,
+                330
+              ]
+            },
+            {
+              "time": "2026-12-06T06:15:00Z",
+              "pass": true,
+              "snr": 7.42,
+              "peak_residual": 37.0,
+              "compact_pixels": 5,
+              "peak_xy": [
+                139,
+                330
+              ]
+            },
+            {
+              "time": "2026-12-06T06:30:00Z",
+              "pass": true,
+              "snr": 5.17,
+              "peak_residual": 27.0,
+              "compact_pixels": 3,
+              "peak_xy": [
+                139,
+                333
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "CCOR1-d9ed8d2af4a7",
       "camera": "ccor1",
@@ -195,15 +343,15 @@
         "pixels": {
           "status": "PASS",
           "evaluated": 6,
-          "passed": 6,
-          "pass_fraction": 1.0,
+          "passed": 5,
+          "pass_fraction": 0.833,
           "minimum_fraction": 0.75,
           "samples": [
             {
               "time": "2026-12-06T04:15:00Z",
               "pass": true,
-              "snr": 16.86,
-              "peak_residual": 50.0,
+              "snr": 17.54,
+              "peak_residual": 52.0,
               "compact_pixels": 3,
               "peak_xy": [
                 135,
@@ -213,9 +361,9 @@
             {
               "time": "2026-12-06T04:30:00Z",
               "pass": true,
-              "snr": 21.92,
-              "peak_residual": 66.0,
-              "compact_pixels": 4,
+              "snr": 22.93,
+              "peak_residual": 69.0,
+              "compact_pixels": 3,
               "peak_xy": [
                 136,
                 329
@@ -224,8 +372,8 @@
             {
               "time": "2026-12-06T04:45:00Z",
               "pass": true,
-              "snr": 25.29,
-              "peak_residual": 75.0,
+              "snr": 26.31,
+              "peak_residual": 78.0,
               "compact_pixels": 3,
               "peak_xy": [
                 136,
@@ -237,7 +385,7 @@
               "pass": true,
               "snr": 37.1,
               "peak_residual": 55.0,
-              "compact_pixels": 6,
+              "compact_pixels": 8,
               "peak_xy": [
                 137,
                 329
@@ -246,9 +394,9 @@
             {
               "time": "2026-12-06T05:15:00Z",
               "pass": true,
-              "snr": 43.84,
+              "snr": 21.58,
               "peak_residual": 64.0,
-              "compact_pixels": 8,
+              "compact_pixels": 5,
               "peak_xy": [
                 137,
                 329
@@ -256,10 +404,10 @@
             },
             {
               "time": "2026-12-06T05:45:00Z",
-              "pass": true,
-              "snr": 4.72,
+              "pass": false,
+              "snr": 2.92,
               "peak_residual": 14.0,
-              "compact_pixels": 2,
+              "compact_pixels": 1,
               "peak_xy": [
                 143,
                 330
@@ -383,16 +531,16 @@
         "pixels": {
           "status": "PASS",
           "evaluated": 7,
-          "passed": 7,
-          "pass_fraction": 1.0,
+          "passed": 6,
+          "pass_fraction": 0.857,
           "minimum_fraction": 0.75,
           "samples": [
             {
               "time": "2026-12-06T04:00:00Z",
               "pass": true,
-              "snr": 16.86,
-              "peak_residual": 51.0,
-              "compact_pixels": 4,
+              "snr": 13.62,
+              "peak_residual": 52.0,
+              "compact_pixels": 3,
               "peak_xy": [
                 134,
                 324
@@ -401,8 +549,8 @@
             {
               "time": "2026-12-06T04:15:00Z",
               "pass": true,
-              "snr": 14.5,
-              "peak_residual": 43.0,
+              "snr": 12.01,
+              "peak_residual": 45.0,
               "compact_pixels": 5,
               "peak_xy": [
                 135,
@@ -412,8 +560,8 @@
             {
               "time": "2026-12-06T04:30:00Z",
               "pass": true,
-              "snr": 16.86,
-              "peak_residual": 51.0,
+              "snr": 17.54,
+              "peak_residual": 53.0,
               "compact_pixels": 4,
               "peak_xy": [
                 135,
@@ -423,8 +571,8 @@
             {
               "time": "2026-12-06T04:45:00Z",
               "pass": true,
-              "snr": 25.29,
-              "peak_residual": 75.0,
+              "snr": 26.31,
+              "peak_residual": 78.0,
               "compact_pixels": 3,
               "peak_xy": [
                 136,
@@ -436,7 +584,7 @@
               "pass": true,
               "snr": 37.1,
               "peak_residual": 55.0,
-              "compact_pixels": 6,
+              "compact_pixels": 8,
               "peak_xy": [
                 137,
                 329
@@ -445,9 +593,9 @@
             {
               "time": "2026-12-06T05:15:00Z",
               "pass": true,
-              "snr": 43.84,
+              "snr": 21.58,
               "peak_residual": 64.0,
-              "compact_pixels": 8,
+              "compact_pixels": 5,
               "peak_xy": [
                 137,
                 329
@@ -455,203 +603,13 @@
             },
             {
               "time": "2026-12-06T05:45:00Z",
-              "pass": true,
-              "snr": 4.72,
+              "pass": false,
+              "snr": 2.92,
               "peak_residual": 14.0,
-              "compact_pixels": 2,
+              "compact_pixels": 1,
               "peak_xy": [
                 143,
                 330
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "CCOR1-2e5123eda288",
-      "camera": "ccor1",
-      "review_class": "UNVERIFIED_MOTION",
-      "first": "2026-12-06T00:45:00Z",
-      "last": "2026-12-06T04:30:00Z",
-      "frames": 11,
-      "x_first": 98.0,
-      "y_first": 288.0,
-      "x_last": 113.0,
-      "y_last": 290.0,
-      "vx_px_h": 4.61,
-      "vy_px_h": 0.74,
-      "speed_px_h": 4.67,
-      "sunward_px_h": 3.79,
-      "rms_px": 1.23,
-      "processing_shape": [
-        512,
-        512
-      ],
-      "source_jpeg_shape": [
-        1204,
-        1205
-      ],
-      "source": "NOAA SWPC calibrated, background-subtracted L3 JPEG",
-      "points": [
-        {
-          "time": "2026-12-06T00:45:00Z",
-          "x": 98.0,
-          "y": 288.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0045_ccor1_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T01:00:00Z",
-          "x": 99.0,
-          "y": 288.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0100_ccor1_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T01:15:00Z",
-          "x": 99.0,
-          "y": 288.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0115_ccor1_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T01:30:00Z",
-          "x": 100.0,
-          "y": 288.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0130_ccor1_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T01:45:00Z",
-          "x": 100.0,
-          "y": 288.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0145_ccor1_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T02:00:00Z",
-          "x": 101.0,
-          "y": 288.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0200_ccor1_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T02:45:00Z",
-          "x": 106.0,
-          "y": 291.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0245_ccor1_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T03:30:00Z",
-          "x": 111.0,
-          "y": 290.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0330_ccor1_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T03:45:00Z",
-          "x": 112.0,
-          "y": 290.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0345_ccor1_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T04:00:00Z",
-          "x": 112.0,
-          "y": 290.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0400_ccor1_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T04:30:00Z",
-          "x": 113.0,
-          "y": 290.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0430_ccor1_1024by960.jpg"
-        }
-      ],
-      "motion_consistency": {
-        "status": "PROVISIONALLY_CONSISTENT",
-        "reason": "No large local kinks detected",
-        "triples_checked": 9,
-        "max_kink_px": 2.0,
-        "max_velocity_change_px_h": 5.33,
-        "large_kinks": 0,
-        "direction_reversals": 0,
-        "thresholds": {
-          "kink_px": 3.0,
-          "velocity_change_px_h": 12.0
-        }
-      },
-      "review_motion_evidence": {
-        "status": "MEASURABLE_MOTION",
-        "displacement_px_512": 15.13,
-        "duration_hours": 3.75,
-        "speed_px_h_512": 4.04,
-        "observation_count": 11,
-        "minimum_displacement_px_512": 6.0,
-        "minimum_speed_px_h_512": 3.0,
-        "minimum_duration_hours": 1.5,
-        "minimum_observations": 5
-      },
-      "review_stage": "ESTABLISHED",
-      "field_rim_review": {
-        "status": "CLEAR",
-        "checked": 4,
-        "rim_hits": 0,
-        "margin_px_512": 8
-      },
-      "review_validation": {
-        "status": "PASS",
-        "continuity": {
-          "status": "PASS",
-          "matched": 4,
-          "available": 5,
-          "coverage": 0.8,
-          "longest_missing_run": 1,
-          "minimum_coverage": 0.7,
-          "maximum_missing_run": 2
-        },
-        "pixels": {
-          "status": "PASS",
-          "evaluated": 4,
-          "passed": 4,
-          "pass_fraction": 1.0,
-          "minimum_fraction": 0.75,
-          "samples": [
-            {
-              "time": "2026-12-06T03:30:00Z",
-              "pass": true,
-              "snr": 17.09,
-              "peak_residual": 39.0,
-              "compact_pixels": 6,
-              "peak_xy": [
-                111,
-                290
-              ]
-            },
-            {
-              "time": "2026-12-06T03:45:00Z",
-              "pass": true,
-              "snr": 20.23,
-              "peak_residual": 30.0,
-              "compact_pixels": 5,
-              "peak_xy": [
-                112,
-                290
-              ]
-            },
-            {
-              "time": "2026-12-06T04:00:00Z",
-              "pass": true,
-              "snr": 22.26,
-              "peak_residual": 34.0,
-              "compact_pixels": 5,
-              "peak_xy": [
-                112,
-                290
-              ]
-            },
-            {
-              "time": "2026-12-06T04:30:00Z",
-              "pass": true,
-              "snr": 19.22,
-              "peak_residual": 58.0,
-              "compact_pixels": 3,
-              "peak_xy": [
-                113,
-                290
               ]
             }
           ]
@@ -813,7 +771,7 @@
             {
               "time": "2026-12-06T05:45:00Z",
               "pass": true,
-              "snr": 6.74,
+              "snr": 10.5,
               "peak_residual": 10.0,
               "compact_pixels": 4,
               "peak_xy": [
@@ -824,8 +782,8 @@
             {
               "time": "2026-12-06T06:00:00Z",
               "pass": true,
-              "snr": 13.0,
-              "peak_residual": 13.0,
+              "snr": 8.09,
+              "peak_residual": 12.0,
               "compact_pixels": 2,
               "peak_xy": [
                 251,
@@ -835,9 +793,9 @@
             {
               "time": "2026-12-06T06:15:00Z",
               "pass": true,
-              "snr": 15.51,
-              "peak_residual": 23.0,
-              "compact_pixels": 2,
+              "snr": 14.84,
+              "peak_residual": 22.0,
+              "compact_pixels": 1,
               "peak_xy": [
                 251,
                 419
@@ -881,7 +839,7 @@
               "pass": true,
               "snr": 14.84,
               "peak_residual": 22.0,
-              "compact_pixels": 3,
+              "compact_pixels": 2,
               "peak_xy": [
                 253,
                 419
@@ -892,368 +850,21 @@
       }
     },
     {
-      "id": "CCOR2-48766d60235a",
+      "id": "CCOR2-e79d66f5d566",
       "camera": "ccor2",
       "review_class": "UNVERIFIED_MOTION",
       "first": "2026-12-06T04:30:00Z",
-      "last": "2026-12-06T05:45:00Z",
-      "frames": 5,
-      "x_first": 210.0,
-      "y_first": 350.0,
-      "x_last": 215.0,
-      "y_last": 349.0,
-      "vx_px_h": 3.62,
-      "vy_px_h": -0.76,
-      "speed_px_h": 3.7,
-      "sunward_px_h": 2.41,
-      "rms_px": 0.82,
-      "processing_shape": [
-        512,
-        512
-      ],
-      "source_jpeg_shape": [
-        1204,
-        1205
-      ],
-      "source": "NOAA SWPC calibrated, background-subtracted L3 JPEG",
-      "points": [
-        {
-          "time": "2026-12-06T04:30:00Z",
-          "x": 210.0,
-          "y": 350.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0430_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T04:45:00Z",
-          "x": 211.0,
-          "y": 350.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0445_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T05:00:00Z",
-          "x": 211.0,
-          "y": 350.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0500_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T05:15:00Z",
-          "x": 211.0,
-          "y": 350.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0515_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T05:45:00Z",
-          "x": 215.0,
-          "y": 349.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0545_ccor2_1024by960.jpg"
-        }
-      ],
-      "motion_consistency": {
-        "status": "PROVISIONALLY_CONSISTENT",
-        "reason": "No large local kinks detected",
-        "triples_checked": 3,
-        "max_kink_px": 1.37,
-        "max_velocity_change_px_h": 8.25,
-        "large_kinks": 0,
-        "direction_reversals": 0,
-        "thresholds": {
-          "kink_px": 3.0,
-          "velocity_change_px_h": 12.0
-        }
-      },
-      "review_motion_evidence": {
-        "status": "LIMITED_MOTION_EVIDENCE",
-        "displacement_px_512": 5.1,
-        "duration_hours": 1.25,
-        "speed_px_h_512": 4.08,
-        "observation_count": 5,
-        "minimum_displacement_px_512": 6.0,
-        "minimum_speed_px_h_512": 3.0,
-        "minimum_duration_hours": 1.5,
-        "minimum_observations": 5
-      },
-      "review_stage": "EARLY",
-      "field_rim_review": {
-        "status": "CLEAR",
-        "checked": 5,
-        "rim_hits": 0,
-        "margin_px_512": 8
-      },
-      "review_validation": {
-        "status": "PASS",
-        "continuity": {
-          "status": "PASS",
-          "matched": 5,
-          "available": 6,
-          "coverage": 0.833,
-          "longest_missing_run": 1,
-          "minimum_coverage": 0.7,
-          "maximum_missing_run": 2
-        },
-        "pixels": {
-          "status": "PASS",
-          "evaluated": 5,
-          "passed": 5,
-          "pass_fraction": 1.0,
-          "minimum_fraction": 0.75,
-          "samples": [
-            {
-              "time": "2026-12-06T04:30:00Z",
-              "pass": true,
-              "snr": 14.16,
-              "peak_residual": 20.0,
-              "compact_pixels": 4,
-              "peak_xy": [
-                210,
-                350
-              ]
-            },
-            {
-              "time": "2026-12-06T04:45:00Z",
-              "pass": true,
-              "snr": 16.19,
-              "peak_residual": 24.0,
-              "compact_pixels": 3,
-              "peak_xy": [
-                210,
-                350
-              ]
-            },
-            {
-              "time": "2026-12-06T05:00:00Z",
-              "pass": true,
-              "snr": 12.82,
-              "peak_residual": 19.0,
-              "compact_pixels": 1,
-              "peak_xy": [
-                211,
-                350
-              ]
-            },
-            {
-              "time": "2026-12-06T05:15:00Z",
-              "pass": true,
-              "snr": 19.56,
-              "peak_residual": 29.0,
-              "compact_pixels": 3,
-              "peak_xy": [
-                211,
-                350
-              ]
-            },
-            {
-              "time": "2026-12-06T05:45:00Z",
-              "pass": true,
-              "snr": 7.42,
-              "peak_residual": 10.0,
-              "compact_pixels": 3,
-              "peak_xy": [
-                215,
-                349
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "CCOR2-705ce84c869c",
-      "camera": "ccor2",
-      "review_class": "UNVERIFIED_MOTION",
-      "first": "2026-12-06T04:15:00Z",
-      "last": "2026-12-06T05:30:00Z",
-      "frames": 6,
-      "x_first": 161.0,
-      "y_first": 319.0,
-      "x_last": 164.0,
-      "y_last": 323.0,
-      "vx_px_h": 2.17,
-      "vy_px_h": 3.66,
-      "speed_px_h": 4.25,
-      "sunward_px_h": 0.14,
-      "rms_px": 0.71,
-      "processing_shape": [
-        512,
-        512
-      ],
-      "source_jpeg_shape": [
-        1204,
-        1205
-      ],
-      "source": "NOAA SWPC calibrated, background-subtracted L3 JPEG",
-      "points": [
-        {
-          "time": "2026-12-06T04:15:00Z",
-          "x": 161.0,
-          "y": 319.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0415_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T04:30:00Z",
-          "x": 162.0,
-          "y": 320.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0430_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T04:45:00Z",
-          "x": 162.0,
-          "y": 320.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0445_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T05:00:00Z",
-          "x": 163.0,
-          "y": 323.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0500_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T05:15:00Z",
-          "x": 163.0,
-          "y": 323.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0515_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T05:30:00Z",
-          "x": 164.0,
-          "y": 323.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0530_ccor2_1024by960.jpg"
-        }
-      ],
-      "motion_consistency": {
-        "status": "PROVISIONALLY_CONSISTENT",
-        "reason": "No large local kinks detected",
-        "triples_checked": 4,
-        "max_kink_px": 1.58,
-        "max_velocity_change_px_h": 12.65,
-        "large_kinks": 0,
-        "direction_reversals": 0,
-        "thresholds": {
-          "kink_px": 3.0,
-          "velocity_change_px_h": 12.0
-        }
-      },
-      "review_motion_evidence": {
-        "status": "LIMITED_MOTION_EVIDENCE",
-        "displacement_px_512": 5.0,
-        "duration_hours": 1.25,
-        "speed_px_h_512": 4.0,
-        "observation_count": 6,
-        "minimum_displacement_px_512": 6.0,
-        "minimum_speed_px_h_512": 3.0,
-        "minimum_duration_hours": 1.5,
-        "minimum_observations": 5
-      },
-      "review_stage": "EARLY",
-      "field_rim_review": {
-        "status": "CLEAR",
-        "checked": 6,
-        "rim_hits": 0,
-        "margin_px_512": 8
-      },
-      "review_validation": {
-        "status": "PASS",
-        "continuity": {
-          "status": "PASS",
-          "matched": 6,
-          "available": 6,
-          "coverage": 1.0,
-          "longest_missing_run": 0,
-          "minimum_coverage": 0.7,
-          "maximum_missing_run": 2
-        },
-        "pixels": {
-          "status": "PASS",
-          "evaluated": 6,
-          "passed": 6,
-          "pass_fraction": 1.0,
-          "minimum_fraction": 0.75,
-          "samples": [
-            {
-              "time": "2026-12-06T04:15:00Z",
-              "pass": true,
-              "snr": 21.58,
-              "peak_residual": 32.0,
-              "compact_pixels": 2,
-              "peak_xy": [
-                161,
-                319
-              ]
-            },
-            {
-              "time": "2026-12-06T04:30:00Z",
-              "pass": true,
-              "snr": 13.49,
-              "peak_residual": 20.0,
-              "compact_pixels": 5,
-              "peak_xy": [
-                162,
-                319
-              ]
-            },
-            {
-              "time": "2026-12-06T04:45:00Z",
-              "pass": true,
-              "snr": 24.96,
-              "peak_residual": 37.0,
-              "compact_pixels": 5,
-              "peak_xy": [
-                162,
-                320
-              ]
-            },
-            {
-              "time": "2026-12-06T05:00:00Z",
-              "pass": true,
-              "snr": 12.82,
-              "peak_residual": 19.0,
-              "compact_pixels": 3,
-              "peak_xy": [
-                163,
-                323
-              ]
-            },
-            {
-              "time": "2026-12-06T05:15:00Z",
-              "pass": true,
-              "snr": 14.84,
-              "peak_residual": 22.0,
-              "compact_pixels": 4,
-              "peak_xy": [
-                163,
-                323
-              ]
-            },
-            {
-              "time": "2026-12-06T05:30:00Z",
-              "pass": true,
-              "snr": 7.42,
-              "peak_residual": 11.0,
-              "compact_pixels": 3,
-              "peak_xy": [
-                164,
-                323
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "CCOR2-d9c2623dec63",
-      "camera": "ccor2",
-      "review_class": "UNVERIFIED_MOTION",
-      "first": "2026-12-06T03:15:00Z",
       "last": "2026-12-06T05:15:00Z",
-      "frames": 7,
-      "x_first": 190.0,
-      "y_first": 136.0,
-      "x_last": 196.0,
-      "y_last": 138.0,
-      "vx_px_h": 3.11,
-      "vy_px_h": 1.2,
-      "speed_px_h": 3.34,
-      "sunward_px_h": 2.29,
-      "rms_px": 0.75,
+      "frames": 4,
+      "x_first": 342.0,
+      "y_first": 275.0,
+      "x_last": 337.0,
+      "y_last": 272.0,
+      "vx_px_h": -6.0,
+      "vy_px_h": -3.6,
+      "speed_px_h": 7.0,
+      "sunward_px_h": 7.34,
+      "rms_px": 0.74,
       "processing_shape": [
         512,
         512
@@ -1265,224 +876,36 @@
       "source": "NOAA SWPC calibrated, background-subtracted L3 JPEG",
       "points": [
         {
-          "time": "2026-12-06T03:15:00Z",
-          "x": 190.0,
-          "y": 136.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0315_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T03:30:00Z",
-          "x": 191.0,
-          "y": 136.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0330_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T03:45:00Z",
-          "x": 191.0,
-          "y": 136.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0345_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T04:00:00Z",
-          "x": 191.0,
-          "y": 136.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0400_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T04:15:00Z",
-          "x": 192.0,
-          "y": 136.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0415_ccor2_1024by960.jpg"
+          "time": "2026-12-06T04:30:00Z",
+          "x": 342.0,
+          "y": 275.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0430_ccor2_1024by960.jpg"
         },
         {
           "time": "2026-12-06T04:45:00Z",
-          "x": 195.0,
-          "y": 138.0,
+          "x": 340.0,
+          "y": 274.0,
           "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0445_ccor2_1024by960.jpg"
         },
         {
+          "time": "2026-12-06T05:00:00Z",
+          "x": 340.0,
+          "y": 274.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0500_ccor2_1024by960.jpg"
+        },
+        {
           "time": "2026-12-06T05:15:00Z",
-          "x": 196.0,
-          "y": 138.0,
+          "x": 337.0,
+          "y": 272.0,
           "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0515_ccor2_1024by960.jpg"
-        }
-      ],
-      "motion_consistency": {
-        "status": "PROVISIONALLY_CONSISTENT",
-        "reason": "No large local kinks detected",
-        "triples_checked": 5,
-        "max_kink_px": 1.41,
-        "max_velocity_change_px_h": 5.66,
-        "large_kinks": 0,
-        "direction_reversals": 0,
-        "thresholds": {
-          "kink_px": 3.0,
-          "velocity_change_px_h": 12.0
-        }
-      },
-      "review_motion_evidence": {
-        "status": "MEASURABLE_MOTION",
-        "displacement_px_512": 6.32,
-        "duration_hours": 2.0,
-        "speed_px_h_512": 3.16,
-        "observation_count": 7,
-        "minimum_displacement_px_512": 6.0,
-        "minimum_speed_px_h_512": 3.0,
-        "minimum_duration_hours": 1.5,
-        "minimum_observations": 5
-      },
-      "review_stage": "ESTABLISHED",
-      "field_rim_review": {
-        "status": "CLEAR",
-        "checked": 6,
-        "rim_hits": 0,
-        "margin_px_512": 8
-      },
-      "review_validation": {
-        "status": "PASS",
-        "continuity": {
-          "status": "PASS",
-          "matched": 6,
-          "available": 8,
-          "coverage": 0.75,
-          "longest_missing_run": 1,
-          "minimum_coverage": 0.7,
-          "maximum_missing_run": 2
-        },
-        "pixels": {
-          "status": "PASS",
-          "evaluated": 6,
-          "passed": 6,
-          "pass_fraction": 1.0,
-          "minimum_fraction": 0.75,
-          "samples": [
-            {
-              "time": "2026-12-06T03:30:00Z",
-              "pass": true,
-              "snr": 15.51,
-              "peak_residual": 23.0,
-              "compact_pixels": 4,
-              "peak_xy": [
-                191,
-                136
-              ]
-            },
-            {
-              "time": "2026-12-06T03:45:00Z",
-              "pass": true,
-              "snr": 24.28,
-              "peak_residual": 37.0,
-              "compact_pixels": 2,
-              "peak_xy": [
-                191,
-                136
-              ]
-            },
-            {
-              "time": "2026-12-06T04:00:00Z",
-              "pass": true,
-              "snr": 26.98,
-              "peak_residual": 41.0,
-              "compact_pixels": 5,
-              "peak_xy": [
-                191,
-                136
-              ]
-            },
-            {
-              "time": "2026-12-06T04:15:00Z",
-              "pass": true,
-              "snr": 17.54,
-              "peak_residual": 26.0,
-              "compact_pixels": 3,
-              "peak_xy": [
-                192,
-                136
-              ]
-            },
-            {
-              "time": "2026-12-06T04:45:00Z",
-              "pass": true,
-              "snr": 8.09,
-              "peak_residual": 12.0,
-              "compact_pixels": 4,
-              "peak_xy": [
-                195,
-                138
-              ]
-            },
-            {
-              "time": "2026-12-06T05:15:00Z",
-              "pass": true,
-              "snr": 7.42,
-              "peak_residual": 11.0,
-              "compact_pixels": 3,
-              "peak_xy": [
-                196,
-                138
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "CCOR2-13281f9f4b99",
-      "camera": "ccor2",
-      "review_class": "UNVERIFIED_MOTION",
-      "first": "2026-12-06T03:45:00Z",
-      "last": "2026-12-06T04:30:00Z",
-      "frames": 4,
-      "x_first": 296.0,
-      "y_first": 96.0,
-      "x_last": 292.0,
-      "y_last": 110.0,
-      "vx_px_h": -5.6,
-      "vy_px_h": 18.8,
-      "speed_px_h": 19.62,
-      "sunward_px_h": 19.4,
-      "rms_px": 0.35,
-      "processing_shape": [
-        512,
-        512
-      ],
-      "source_jpeg_shape": [
-        1204,
-        1205
-      ],
-      "source": "NOAA SWPC calibrated, background-subtracted L3 JPEG",
-      "points": [
-        {
-          "time": "2026-12-06T03:45:00Z",
-          "x": 296.0,
-          "y": 96.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0345_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T04:00:00Z",
-          "x": 295.0,
-          "y": 100.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0400_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T04:15:00Z",
-          "x": 293.0,
-          "y": 105.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0415_ccor2_1024by960.jpg"
-        },
-        {
-          "time": "2026-12-06T04:30:00Z",
-          "x": 292.0,
-          "y": 110.0,
-          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0430_ccor2_1024by960.jpg"
         }
       ],
       "motion_consistency": {
         "status": "PROVISIONALLY_CONSISTENT",
         "reason": "No large local kinks detected",
         "triples_checked": 2,
-        "max_kink_px": 0.71,
-        "max_velocity_change_px_h": 5.66,
+        "max_kink_px": 1.8,
+        "max_velocity_change_px_h": 14.42,
         "large_kinks": 0,
         "direction_reversals": 0,
         "thresholds": {
@@ -1492,9 +915,9 @@
       },
       "review_motion_evidence": {
         "status": "LIMITED_MOTION_EVIDENCE",
-        "displacement_px_512": 14.56,
+        "displacement_px_512": 5.83,
         "duration_hours": 0.75,
-        "speed_px_h_512": 19.41,
+        "speed_px_h_512": 7.77,
         "observation_count": 4,
         "minimum_displacement_px_512": 6.0,
         "minimum_speed_px_h_512": 3.0,
@@ -1527,47 +950,373 @@
           "minimum_fraction": 0.75,
           "samples": [
             {
-              "time": "2026-12-06T03:45:00Z",
-              "pass": false,
-              "snr": 2.56,
-              "peak_residual": 12.0,
-              "compact_pixels": 0,
+              "time": "2026-12-06T04:30:00Z",
+              "pass": true,
+              "snr": 8.09,
+              "peak_residual": 13.0,
+              "compact_pixels": 16,
               "peak_xy": [
-                296,
-                96
+                340,
+                274
               ]
             },
             {
-              "time": "2026-12-06T04:00:00Z",
+              "time": "2026-12-06T04:45:00Z",
               "pass": true,
-              "snr": 3.78,
+              "snr": 4.38,
               "peak_residual": 14.0,
-              "compact_pixels": 1,
+              "compact_pixels": 6,
               "peak_xy": [
-                295,
-                100
+                340,
+                274
               ]
             },
+            {
+              "time": "2026-12-06T05:00:00Z",
+              "pass": true,
+              "snr": 3.71,
+              "peak_residual": 13.0,
+              "compact_pixels": 4,
+              "peak_xy": [
+                340,
+                274
+              ]
+            },
+            {
+              "time": "2026-12-06T05:15:00Z",
+              "pass": false,
+              "snr": 8.77,
+              "peak_residual": 13.0,
+              "compact_pixels": 23,
+              "peak_xy": [
+                337,
+                272
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "CCOR2-f644e38e4e4a",
+      "camera": "ccor2",
+      "review_class": "UNVERIFIED_MOTION",
+      "first": "2026-12-06T02:30:00Z",
+      "last": "2026-12-06T05:00:00Z",
+      "frames": 6,
+      "x_first": 415.0,
+      "y_first": 327.0,
+      "x_last": 407.0,
+      "y_last": 336.0,
+      "vx_px_h": -3.83,
+      "vy_px_h": 4.01,
+      "speed_px_h": 5.55,
+      "sunward_px_h": 1.3,
+      "rms_px": 1.53,
+      "processing_shape": [
+        512,
+        512
+      ],
+      "source_jpeg_shape": [
+        1204,
+        1205
+      ],
+      "source": "NOAA SWPC calibrated, background-subtracted L3 JPEG",
+      "points": [
+        {
+          "time": "2026-12-06T02:30:00Z",
+          "x": 415.0,
+          "y": 327.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0230_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T02:45:00Z",
+          "x": 414.0,
+          "y": 328.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0245_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T04:15:00Z",
+          "x": 406.0,
+          "y": 336.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0415_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T04:30:00Z",
+          "x": 406.0,
+          "y": 336.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0430_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T04:45:00Z",
+          "x": 406.0,
+          "y": 336.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0445_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T05:00:00Z",
+          "x": 407.0,
+          "y": 336.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0500_ccor2_1024by960.jpg"
+        }
+      ],
+      "motion_consistency": {
+        "status": "PROVISIONALLY_CONSISTENT",
+        "reason": "No large local kinks detected",
+        "triples_checked": 4,
+        "max_kink_px": 1.62,
+        "max_velocity_change_px_h": 7.54,
+        "large_kinks": 0,
+        "direction_reversals": 0,
+        "thresholds": {
+          "kink_px": 3.0,
+          "velocity_change_px_h": 12.0
+        }
+      },
+      "review_motion_evidence": {
+        "status": "MEASURABLE_MOTION",
+        "displacement_px_512": 12.04,
+        "duration_hours": 2.5,
+        "speed_px_h_512": 4.82,
+        "observation_count": 6,
+        "minimum_displacement_px_512": 6.0,
+        "minimum_speed_px_h_512": 3.0,
+        "minimum_duration_hours": 1.5,
+        "minimum_observations": 5
+      },
+      "review_stage": "ESTABLISHED",
+      "field_rim_review": {
+        "status": "CLEAR",
+        "checked": 4,
+        "rim_hits": 0,
+        "margin_px_512": 8
+      },
+      "review_validation": {
+        "status": "PASS",
+        "continuity": {
+          "status": "PASS",
+          "matched": 4,
+          "available": 5,
+          "coverage": 0.8,
+          "longest_missing_run": 1,
+          "minimum_coverage": 0.7,
+          "maximum_missing_run": 2
+        },
+        "pixels": {
+          "status": "PASS",
+          "evaluated": 4,
+          "passed": 4,
+          "pass_fraction": 1.0,
+          "minimum_fraction": 0.75,
+          "samples": [
             {
               "time": "2026-12-06T04:15:00Z",
               "pass": true,
-              "snr": 3.71,
-              "peak_residual": 12.0,
-              "compact_pixels": 1,
+              "snr": 37.77,
+              "peak_residual": 57.0,
+              "compact_pixels": 4,
               "peak_xy": [
-                293,
-                105
+                406,
+                336
               ]
             },
             {
               "time": "2026-12-06T04:30:00Z",
               "pass": true,
-              "snr": 4.72,
-              "peak_residual": 14.0,
-              "compact_pixels": 2,
+              "snr": 22.26,
+              "peak_residual": 33.0,
+              "compact_pixels": 7,
               "peak_xy": [
-                292,
-                110
+                406,
+                336
+              ]
+            },
+            {
+              "time": "2026-12-06T04:45:00Z",
+              "pass": true,
+              "snr": 18.21,
+              "peak_residual": 27.0,
+              "compact_pixels": 5,
+              "peak_xy": [
+                406,
+                336
+              ]
+            },
+            {
+              "time": "2026-12-06T05:00:00Z",
+              "pass": true,
+              "snr": 39.12,
+              "peak_residual": 58.0,
+              "compact_pixels": 6,
+              "peak_xy": [
+                407,
+                336
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "CCOR2-71051d72544e",
+      "camera": "ccor2",
+      "review_class": "UNVERIFIED_MOTION",
+      "first": "2026-12-06T03:15:00Z",
+      "last": "2026-12-06T04:45:00Z",
+      "frames": 7,
+      "x_first": 306.0,
+      "y_first": 325.0,
+      "x_last": 290.0,
+      "y_last": 335.0,
+      "vx_px_h": -11.86,
+      "vy_px_h": 7.43,
+      "speed_px_h": 13.99,
+      "sunward_px_h": -0.53,
+      "rms_px": 1.56,
+      "processing_shape": [
+        512,
+        512
+      ],
+      "source_jpeg_shape": [
+        1204,
+        1205
+      ],
+      "source": "NOAA SWPC calibrated, background-subtracted L3 JPEG",
+      "points": [
+        {
+          "time": "2026-12-06T03:15:00Z",
+          "x": 306.0,
+          "y": 325.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0315_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T03:30:00Z",
+          "x": 303.0,
+          "y": 327.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0330_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T03:45:00Z",
+          "x": 301.0,
+          "y": 328.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0345_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T04:00:00Z",
+          "x": 296.0,
+          "y": 332.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0400_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T04:15:00Z",
+          "x": 292.0,
+          "y": 334.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0415_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T04:30:00Z",
+          "x": 290.0,
+          "y": 335.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0430_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-06T04:45:00Z",
+          "x": 290.0,
+          "y": 335.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0445_ccor2_1024by960.jpg"
+        }
+      ],
+      "motion_consistency": {
+        "status": "PROVISIONALLY_CONSISTENT",
+        "reason": "No large local kinks detected",
+        "triples_checked": 5,
+        "max_kink_px": 2.12,
+        "max_velocity_change_px_h": 16.97,
+        "large_kinks": 0,
+        "direction_reversals": 0,
+        "thresholds": {
+          "kink_px": 3.0,
+          "velocity_change_px_h": 12.0
+        }
+      },
+      "review_motion_evidence": {
+        "status": "MEASURABLE_MOTION",
+        "displacement_px_512": 18.87,
+        "duration_hours": 1.5,
+        "speed_px_h_512": 12.58,
+        "observation_count": 7,
+        "minimum_displacement_px_512": 6.0,
+        "minimum_speed_px_h_512": 3.0,
+        "minimum_duration_hours": 1.5,
+        "minimum_observations": 5
+      },
+      "review_stage": "ESTABLISHED",
+      "field_rim_review": {
+        "status": "CLEAR",
+        "checked": 4,
+        "rim_hits": 0,
+        "margin_px_512": 8
+      },
+      "review_validation": {
+        "status": "PASS",
+        "continuity": {
+          "status": "PASS",
+          "matched": 4,
+          "available": 4,
+          "coverage": 1.0,
+          "longest_missing_run": 0,
+          "minimum_coverage": 0.7,
+          "maximum_missing_run": 2
+        },
+        "pixels": {
+          "status": "PASS",
+          "evaluated": 4,
+          "passed": 3,
+          "pass_fraction": 0.75,
+          "minimum_fraction": 0.75,
+          "samples": [
+            {
+              "time": "2026-12-06T04:00:00Z",
+              "pass": false,
+              "snr": 1.01,
+              "peak_residual": 10.0,
+              "compact_pixels": 0,
+              "peak_xy": [
+                297,
+                330
+              ]
+            },
+            {
+              "time": "2026-12-06T04:15:00Z",
+              "pass": true,
+              "snr": 3.78,
+              "peak_residual": 20.0,
+              "compact_pixels": 1,
+              "peak_xy": [
+                290,
+                335
+              ]
+            },
+            {
+              "time": "2026-12-06T04:30:00Z",
+              "pass": true,
+              "snr": 3.1,
+              "peak_residual": 15.0,
+              "compact_pixels": 1,
+              "peak_xy": [
+                290,
+                335
+              ]
+            },
+            {
+              "time": "2026-12-06T04:45:00Z",
+              "pass": true,
+              "snr": 4.72,
+              "peak_residual": 21.0,
+              "compact_pixels": 1,
+              "peak_xy": [
+                290,
+                335
               ]
             }
           ]
@@ -1577,14 +1326,6 @@
   ],
   "frame_manifests": {
     "ccor1": [
-      {
-        "time": "2026-12-05T18:30:00Z",
-        "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261205_1830_ccor1_1024by960.jpg"
-      },
-      {
-        "time": "2026-12-05T18:45:00Z",
-        "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261205_1845_ccor1_1024by960.jpg"
-      },
       {
         "time": "2026-12-05T19:00:00Z",
         "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261205_1900_ccor1_1024by960.jpg"
@@ -1796,17 +1537,17 @@
       {
         "time": "2026-12-06T08:00:00Z",
         "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0800_ccor1_1024by960.jpg"
+      },
+      {
+        "time": "2026-12-06T08:15:00Z",
+        "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0815_ccor1_1024by960.jpg"
+      },
+      {
+        "time": "2026-12-06T08:30:00Z",
+        "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261206_0830_ccor1_1024by960.jpg"
       }
     ],
     "ccor2": [
-      {
-        "time": "2026-12-05T18:30:00Z",
-        "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261205_1830_ccor2_1024by960.jpg"
-      },
-      {
-        "time": "2026-12-05T18:45:00Z",
-        "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261205_1845_ccor2_1024by960.jpg"
-      },
       {
         "time": "2026-12-05T19:00:00Z",
         "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261205_1900_ccor2_1024by960.jpg"
@@ -2018,27 +1759,34 @@
       {
         "time": "2026-12-06T08:00:00Z",
         "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0800_ccor2_1024by960.jpg"
+      },
+      {
+        "time": "2026-12-06T08:15:00Z",
+        "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0815_ccor2_1024by960.jpg"
+      },
+      {
+        "time": "2026-12-06T08:30:00Z",
+        "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261206_0830_ccor2_1024by960.jpg"
       }
     ]
   },
   "review_shortlist_ids": [
+    "CCOR1-15d333d6060f",
     "CCOR1-d9ed8d2af4a7",
     "CCOR1-2afe9ba6a56e",
-    "CCOR1-2e5123eda288",
     "CCOR2-ad58047ef252",
-    "CCOR2-48766d60235a",
-    "CCOR2-705ce84c869c",
-    "CCOR2-d9c2623dec63",
-    "CCOR2-13281f9f4b99"
+    "CCOR2-e79d66f5d566",
+    "CCOR2-f644e38e4e4a",
+    "CCOR2-71051d72544e"
   ],
   "review_shortlist_policy": "Dynamic outer-field rim mask and camera masks; apparent motion >=3 px/hour in 512-pixel image coordinates for early and established public review; cached-frame continuity >=70%, no gap >2, residual compact source evidence on >=75% observed frames; slower tracks retained locally",
   "temporal_overlaps_not_duplicates": [],
   "warning": "Candidate trajectories are UNVERIFIED. Cross-camera time overlap is not a deduplication. No discovery or realtime alert is asserted.",
   "publication_policy": "SHORTLIST_ONLY",
   "local_retained_track_count": 200,
-  "published_review_track_count": 8,
+  "published_review_track_count": 7,
   "published_per_camera": {
     "ccor1": 3,
-    "ccor2": 5
+    "ccor2": 4
   }
 }
