@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T09:04:35Z",
+  "generated_at": "2026-12-11T09:20:04Z",
   "mode": "EXPERIMENTAL_REVIEW_ONLY",
   "automatic_email_alerts": false,
   "independently_confirmed": false,
@@ -10,7 +10,7 @@
       "new_images": 1,
       "indexed_images": 51,
       "cached_recent_frames": 25,
-      "last_frame": "2026-12-11T08:45:00Z",
+      "last_frame": "2026-12-11T09:00:00Z",
       "detected_this_cycle": 2,
       "retained_review_tracks": 100,
       "duplicate_identity_rows_in_prior_output": 0,
@@ -30,13 +30,13 @@
         "complete_search": false,
         "scan_completed": true,
         "stop_reason": null,
-        "seed_pairs_examined": 112,
+        "seed_pairs_examined": 124,
         "distinct_hypotheses": 2,
         "multi_baseline_seeds": false,
         "seed_frame_lags": [
           1
         ],
-        "seed_time_pairs": 8,
+        "seed_time_pairs": 9,
         "selected_hypotheses": 2,
         "per_frame_peak_cap": 70,
         "distinct_hypothesis_budget": 40,
@@ -50,7 +50,7 @@
       "new_images": 1,
       "indexed_images": 31,
       "cached_recent_frames": 19,
-      "last_frame": "2026-12-11T08:45:00Z",
+      "last_frame": "2026-12-11T09:00:00Z",
       "detected_this_cycle": 40,
       "retained_review_tracks": 100,
       "duplicate_identity_rows_in_prior_output": 0,
@@ -60,23 +60,23 @@
       "timestamp_overlay_mask": true,
       "timestamp_excluded_from_prior": 0,
       "timestamp_excluded_new_tracks": 0,
-      "irregular_motion_review_tracks": 7,
+      "irregular_motion_review_tracks": 10,
       "field_rim_excluded_tracks": 0,
-      "evidence_pass_tracks": 32,
-      "evidence_fail_tracks": 23,
+      "evidence_pass_tracks": 30,
+      "evidence_fail_tracks": 22,
       "limited_motion_review_tracks": 75,
       "detector_hit_40_hypothesis_cap": true,
       "detector_search": {
         "complete_search": false,
         "scan_completed": false,
         "stop_reason": "LEGACY_FIRST_40",
-        "seed_pairs_examined": 20179,
+        "seed_pairs_examined": 25777,
         "distinct_hypotheses": 40,
         "multi_baseline_seeds": false,
         "seed_frame_lags": [
           1
         ],
-        "seed_time_pairs": 5,
+        "seed_time_pairs": 6,
         "selected_hypotheses": 40,
         "per_frame_peak_cap": 70,
         "distinct_hypothesis_budget": 40,
@@ -87,6 +87,154 @@
     }
   },
   "tracks": [
+    {
+      "id": "CCOR2-76a3e54bc57a",
+      "camera": "ccor2",
+      "review_class": "UNVERIFIED_MOTION",
+      "first": "2026-12-11T06:30:00Z",
+      "last": "2026-12-11T07:30:00Z",
+      "frames": 4,
+      "x_first": 365.0,
+      "y_first": 370.0,
+      "x_last": 370.0,
+      "y_last": 369.0,
+      "vx_px_h": 5.6,
+      "vy_px_h": -1.2,
+      "speed_px_h": 5.73,
+      "sunward_px_h": -2.79,
+      "rms_px": 0.56,
+      "processing_shape": [
+        512,
+        512
+      ],
+      "source_jpeg_shape": [
+        1204,
+        1205
+      ],
+      "source": "NOAA SWPC calibrated, background-subtracted L3 JPEG",
+      "points": [
+        {
+          "time": "2026-12-11T06:30:00Z",
+          "x": 365.0,
+          "y": 370.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261211_0630_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-11T06:45:00Z",
+          "x": 366.0,
+          "y": 370.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261211_0645_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-11T07:15:00Z",
+          "x": 370.0,
+          "y": 369.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261211_0715_ccor2_1024by960.jpg"
+        },
+        {
+          "time": "2026-12-11T07:30:00Z",
+          "x": 370.0,
+          "y": 369.0,
+          "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261211_0730_ccor2_1024by960.jpg"
+        }
+      ],
+      "motion_consistency": {
+        "status": "PROVISIONALLY_CONSISTENT",
+        "reason": "No large local kinks detected",
+        "triples_checked": 2,
+        "max_kink_px": 1.37,
+        "max_velocity_change_px_h": 8.25,
+        "large_kinks": 0,
+        "direction_reversals": 0,
+        "thresholds": {
+          "kink_px": 3.0,
+          "velocity_change_px_h": 12.0
+        }
+      },
+      "review_motion_evidence": {
+        "status": "LIMITED_MOTION_EVIDENCE",
+        "displacement_px_512": 5.1,
+        "duration_hours": 1.0,
+        "speed_px_h_512": 5.1,
+        "observation_count": 4,
+        "minimum_displacement_px_512": 6.0,
+        "minimum_speed_px_h_512": 3.0,
+        "minimum_duration_hours": 1.5,
+        "minimum_observations": 5
+      },
+      "review_stage": "EARLY",
+      "field_rim_review": {
+        "status": "CLEAR",
+        "checked": 4,
+        "rim_hits": 0,
+        "margin_px_512": 8
+      },
+      "review_validation": {
+        "status": "PASS",
+        "continuity": {
+          "status": "PASS",
+          "matched": 4,
+          "available": 5,
+          "coverage": 0.8,
+          "longest_missing_run": 1,
+          "minimum_coverage": 0.7,
+          "maximum_missing_run": 2
+        },
+        "pixels": {
+          "status": "PASS",
+          "evaluated": 4,
+          "passed": 4,
+          "pass_fraction": 1.0,
+          "minimum_fraction": 0.75,
+          "samples": [
+            {
+              "time": "2026-12-11T06:30:00Z",
+              "pass": true,
+              "snr": 15.51,
+              "peak_residual": 22.0,
+              "compact_pixels": 2,
+              "peak_xy": [
+                365,
+                370
+              ]
+            },
+            {
+              "time": "2026-12-11T06:45:00Z",
+              "pass": true,
+              "snr": 16.19,
+              "peak_residual": 25.0,
+              "compact_pixels": 1,
+              "peak_xy": [
+                366,
+                370
+              ]
+            },
+            {
+              "time": "2026-12-11T07:15:00Z",
+              "pass": true,
+              "snr": 8.09,
+              "peak_residual": 13.0,
+              "compact_pixels": 2,
+              "peak_xy": [
+                370,
+                369
+              ]
+            },
+            {
+              "time": "2026-12-11T07:30:00Z",
+              "pass": true,
+              "snr": 8.77,
+              "peak_residual": 14.0,
+              "compact_pixels": 2,
+              "peak_xy": [
+                370,
+                369
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "CCOR2-35c8c4d23ed5",
       "camera": "ccor2",
@@ -222,7 +370,7 @@
               "pass": true,
               "snr": 55.98,
               "peak_residual": 83.0,
-              "compact_pixels": 7,
+              "compact_pixels": 8,
               "peak_xy": [
                 168,
                 308
@@ -253,9 +401,9 @@
             {
               "time": "2026-12-11T06:15:00Z",
               "pass": true,
-              "snr": 62.05,
+              "snr": 61.38,
               "peak_residual": 91.0,
-              "compact_pixels": 6,
+              "compact_pixels": 5,
               "peak_xy": [
                 169,
                 308
@@ -277,7 +425,7 @@
               "pass": true,
               "snr": 104.0,
               "peak_residual": 104.0,
-              "compact_pixels": 8,
+              "compact_pixels": 9,
               "peak_xy": [
                 170,
                 308
@@ -308,7 +456,7 @@
             {
               "time": "2026-12-11T07:30:00Z",
               "pass": true,
-              "snr": 29.5,
+              "snr": 19.56,
               "peak_residual": 29.0,
               "compact_pixels": 5,
               "peak_xy": [
@@ -428,7 +576,7 @@
       "review_stage": "ESTABLISHED",
       "field_rim_review": {
         "status": "CLEAR",
-        "checked": 8,
+        "checked": 7,
         "rim_hits": 0,
         "margin_px_512": 8
       },
@@ -436,8 +584,8 @@
         "status": "PASS",
         "continuity": {
           "status": "PASS",
-          "matched": 8,
-          "available": 8,
+          "matched": 7,
+          "available": 7,
           "coverage": 1.0,
           "longest_missing_run": 0,
           "minimum_coverage": 0.7,
@@ -445,26 +593,15 @@
         },
         "pixels": {
           "status": "PASS",
-          "evaluated": 8,
-          "passed": 8,
+          "evaluated": 7,
+          "passed": 7,
           "pass_fraction": 1.0,
           "minimum_fraction": 0.75,
           "samples": [
             {
-              "time": "2026-12-11T04:15:00Z",
-              "pass": true,
-              "snr": 33.72,
-              "peak_residual": 50.0,
-              "compact_pixels": 8,
-              "peak_xy": [
-                167,
-                307
-              ]
-            },
-            {
               "time": "2026-12-11T04:30:00Z",
               "pass": true,
-              "snr": 54.63,
+              "snr": 53.96,
               "peak_residual": 81.0,
               "compact_pixels": 7,
               "peak_xy": [
@@ -475,9 +612,9 @@
             {
               "time": "2026-12-11T04:45:00Z",
               "pass": true,
-              "snr": 51.26,
+              "snr": 75.5,
               "peak_residual": 76.0,
-              "compact_pixels": 9,
+              "compact_pixels": 11,
               "peak_xy": [
                 167,
                 308
@@ -519,8 +656,8 @@
             {
               "time": "2026-12-11T05:45:00Z",
               "pass": true,
-              "snr": 23.61,
-              "peak_residual": 35.0,
+              "snr": 36.0,
+              "peak_residual": 36.0,
               "compact_pixels": 8,
               "peak_xy": [
                 169,
@@ -632,7 +769,7 @@
       "review_stage": "EARLY",
       "field_rim_review": {
         "status": "CLEAR",
-        "checked": 6,
+        "checked": 5,
         "rim_hits": 0,
         "margin_px_512": 8
       },
@@ -640,8 +777,8 @@
         "status": "PASS",
         "continuity": {
           "status": "PASS",
-          "matched": 6,
-          "available": 6,
+          "matched": 5,
+          "available": 5,
           "coverage": 1.0,
           "longest_missing_run": 0,
           "minimum_coverage": 0.7,
@@ -649,22 +786,11 @@
         },
         "pixels": {
           "status": "PASS",
-          "evaluated": 6,
-          "passed": 6,
+          "evaluated": 5,
+          "passed": 5,
           "pass_fraction": 1.0,
           "minimum_fraction": 0.75,
           "samples": [
-            {
-              "time": "2026-12-11T04:15:00Z",
-              "pass": true,
-              "snr": 14.0,
-              "peak_residual": 14.0,
-              "compact_pixels": 3,
-              "peak_xy": [
-                160,
-                379
-              ]
-            },
             {
               "time": "2026-12-11T04:30:00Z",
               "pass": true,
@@ -814,7 +940,7 @@
       "review_stage": "EARLY",
       "field_rim_review": {
         "status": "CLEAR",
-        "checked": 5,
+        "checked": 4,
         "rim_hits": 0,
         "margin_px_512": 8
       },
@@ -822,35 +948,24 @@
         "status": "PASS",
         "continuity": {
           "status": "PASS",
-          "matched": 5,
-          "available": 6,
-          "coverage": 0.833,
+          "matched": 4,
+          "available": 5,
+          "coverage": 0.8,
           "longest_missing_run": 1,
           "minimum_coverage": 0.7,
           "maximum_missing_run": 2
         },
         "pixels": {
           "status": "PASS",
-          "evaluated": 5,
-          "passed": 5,
+          "evaluated": 4,
+          "passed": 4,
           "pass_fraction": 1.0,
           "minimum_fraction": 0.75,
           "samples": [
             {
-              "time": "2026-12-11T04:15:00Z",
-              "pass": true,
-              "snr": 19.0,
-              "peak_residual": 19.0,
-              "compact_pixels": 4,
-              "peak_xy": [
-                168,
-                356
-              ]
-            },
-            {
               "time": "2026-12-11T04:30:00Z",
               "pass": true,
-              "snr": 16.0,
+              "snr": 10.79,
               "peak_residual": 16.0,
               "compact_pixels": 2,
               "peak_xy": [
@@ -898,10 +1013,6 @@
   ],
   "frame_manifests": {
     "ccor1": [
-      {
-        "time": "2026-12-10T19:15:00Z",
-        "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261210_1915_ccor1_1024by960.jpg"
-      },
       {
         "time": "2026-12-10T19:30:00Z",
         "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261210_1930_ccor1_1024by960.jpg"
@@ -1197,13 +1308,13 @@
       {
         "time": "2026-12-11T08:45:00Z",
         "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261211_0845_ccor1_1024by960.jpg"
+      },
+      {
+        "time": "2026-12-11T09:00:00Z",
+        "image_url": "https://services.swpc.noaa.gov/products/ccor1/jpegs/20261211_0900_ccor1_1024by960.jpg"
       }
     ],
     "ccor2": [
-      {
-        "time": "2026-12-10T19:15:00Z",
-        "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261210_1915_ccor2_1024by960.jpg"
-      },
       {
         "time": "2026-12-10T19:30:00Z",
         "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261210_1930_ccor2_1024by960.jpg"
@@ -1403,10 +1514,15 @@
       {
         "time": "2026-12-11T08:45:00Z",
         "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261211_0845_ccor2_1024by960.jpg"
+      },
+      {
+        "time": "2026-12-11T09:00:00Z",
+        "image_url": "https://services.swpc.noaa.gov/products/ccor2/jpegs/20261211_0900_ccor2_1024by960.jpg"
       }
     ]
   },
   "review_shortlist_ids": [
+    "CCOR2-76a3e54bc57a",
     "CCOR2-35c8c4d23ed5",
     "CCOR2-cd48a8e075b5",
     "CCOR2-b29b4090d68d",
@@ -1417,9 +1533,9 @@
   "warning": "Candidate trajectories are UNVERIFIED. Cross-camera time overlap is not a deduplication. No discovery or realtime alert is asserted.",
   "publication_policy": "SHORTLIST_ONLY",
   "local_retained_track_count": 200,
-  "published_review_track_count": 4,
+  "published_review_track_count": 5,
   "published_per_camera": {
     "ccor1": 0,
-    "ccor2": 4
+    "ccor2": 5
   }
 }
